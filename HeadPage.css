@@ -3,7 +3,7 @@ body{
     margin: 0;
     padding: 0;
     line-height: 1.6;
-    background-color: #f4f4f4;
+    background-color: #3fc9ffc8;
 }
 
 nav{
@@ -24,12 +24,12 @@ nav a:hover{
     color: #ff0000;
 }
 
-.hero{
+.header-section{
     text-align: center;
     padding: 4rem 1rem
 }
 
-.hero h1{
+.header-section h1{
     font-size: 2.5rem;
     margin-bottom: 1rem;
 }
@@ -39,6 +39,7 @@ main{
     max-width: 800px;
     margin: 0 auto;
     padding: 2rem;
+    background-color: #fff;
 }
 
 section{
