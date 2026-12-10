@@ -49,3 +49,21 @@ section h2{
     grid-template-columns: 1fr 1fr;
     gap: 1.5rem;
 }
+
+.application-box{
+    background-color: #f4f4f4;
+    padding: 1.5rem;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+footer{
+    text-align: center;
+    padding: 1rem;
+    background-color: #333;
+    color: white;
+}
