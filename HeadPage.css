@@ -16,13 +16,13 @@ nav{
 }
 
 nav a{
-    color: white;
+    color: rgb(0, 255, 247);
     text-decoration: none;
     
 }
 
 nav a:hover{
-    color: #ff0000;
+    color: #ffffff;
 }
 
 .header-section{
@@ -64,16 +64,15 @@ section h2{
 }
 
 .application-box {
-    background-color: #ff0000;
+    background-color: #ffffff;
     padding: 1.5rem;
     border-radius: 5px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.601);
 }
 
-article :hover{
+.application-box:hover{
     transform: translateY(-5px);
-    box-shadow: 0 8px 12px black
+    box-shadow: 0 8px 12px black;
 }
 
 html{
@@ -95,12 +94,12 @@ footer{
 }
 
 footer a{
-    color: white;
+    color: rgb(0, 255, 247);
     text-decoration: none;
 }
 
 footer a:hover{
-    color: #ff0000;
+    color: #ffffff;
 }
 
 footer h2{
