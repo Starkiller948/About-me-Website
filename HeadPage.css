@@ -4,7 +4,9 @@ body{
     padding: 0;
     line-height: 1.6;
     background-color: #3fc9ffc8;
-
+    
+    background-image: url("Blue\ flower.png");
+    background-attachment: fixed;
 }
 
 nav{
