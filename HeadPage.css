@@ -1,9 +1,10 @@
 body{
-    font-family: Arial, sans-serif;
+    font-family: 'Times New Roman', Times, serif;
     margin: 0;
     padding: 0;
     line-height: 1.6;
     background-color: #3fc9ffc8;
+
 }
 
 nav{
@@ -17,7 +18,7 @@ nav{
 nav a{
     color: white;
     text-decoration: none;
-   
+    
 }
 
 nav a:hover{
@@ -26,7 +27,8 @@ nav a:hover{
 
 .header-section{
     text-align: center;
-    padding: 4rem 1rem
+    padding: 4rem 1rem;
+    box-shadow: 0 3px 4px rgba(0, 0, 0, 0.848);
 }
 
 .header-section h1{
@@ -40,6 +42,7 @@ main{
     margin: 0 auto;
     padding: 2rem;
     background-color: #fff;
+    box-shadow: 0 3px 4px rgba(0, 0, 0, 0.848);
 }
 
 section{
@@ -57,13 +60,20 @@ section h2{
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1.5rem;
+    
 }
 
-.application-box{
-    background-color: #f4f4f4;
+.application-box {
+    background-color: #ff0000;
     padding: 1.5rem;
     border-radius: 5px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    
+}
+
+article :hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px black
 }
 
 html{
