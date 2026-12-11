@@ -83,6 +83,34 @@ section h2{
     box-shadow: 0 8px 12px black;
 }
 
+
+
+
+
+.hover-text{
+    cursor: pointer;
+    color: blue;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: white;
+    color: black;
+    min-width: 200px;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+
+
+
 html{
     scroll-behavior: smooth;
 }
