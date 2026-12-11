@@ -88,6 +88,7 @@ section h2{
 
 
 .hover-text{
+    position: relative;
     cursor: pointer;
     color: blue;
 }
@@ -95,16 +96,21 @@ section h2{
 .dropdown-content{
     display: none;
     position: absolute;
+    top: 100%;
+    left: 0;
     background-color: white;
     color: black;
     min-width: 200px;
-    padding: 12px;
+    padding: 10px;
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    z-index: 1;
+    z-index: 10;
+
+    
+    
 }
 
-.dropdown:hover .dropdown-content{
+.hover-text:hover .dropdown-content{
     display: block;
 }
 
