@@ -40,7 +40,7 @@ nav a:hover{
 
 
 main{
-    max-width: 800px;
+    max-width: 850px;
     margin: 0 auto;
     padding: 2rem;
     background-color: #fff;
@@ -58,7 +58,8 @@ section{
 section h2{
     color: #333;
     margin-bottom: 1rem;
-    border-bottom: 2px solid #333;
+    border-bottom: 2px solid #00deded5;
+    border-right: 1.5px solid #00deded5;
     padding-bottom: 0.5rem;
     font-size: 1.5rem;
 }
