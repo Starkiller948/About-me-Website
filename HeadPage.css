@@ -85,12 +85,20 @@ section h2{
 
 
 
+/*
+#skills{
+    padding: 2px;
+    background-color: #333;
+} */
+
+
+
 
 
 .hover-text{
     position: relative;
     cursor: pointer;
-    color: blue;
+    color: rgb(0, 0, 0);
 }
 
 .dropdown-content{
