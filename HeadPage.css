@@ -9,6 +9,7 @@ body{
     background-attachment: fixed;
 }
 
+/* Top links to website sections */
 nav{
     background-color: #333;
     padding: 1rem;
@@ -38,7 +39,7 @@ nav a:hover{
     margin-bottom: 1rem;
 }
 
-
+/*Content in white middle section */
 main{
     max-width: 850px;
     margin: 0 auto;
@@ -64,6 +65,7 @@ section h2{
     font-size: 1.5rem;
 }
 
+/* Application boxes */
 .application{
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -90,6 +92,7 @@ ul{
     padding-bottom: 10px;
 } 
 
+/* Skills Text */
 .hover-text{
     position: relative;
     cursor: pointer;
@@ -131,6 +134,8 @@ html{
     scroll-behavior: smooth;
 }
 
+
+/* Footer section and links */
 footer{
     text-align: center;
     padding: 1rem;
